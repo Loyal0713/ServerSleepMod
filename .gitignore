@@ -1,0 +1,77 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Gradle build output
+/build/
+/.gradle/
+/out/
+loom-cache/
+
+# VS Code settings (optional, not required for build)
+.vscode/
+
+# IDE files (optional, not required for build)
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependency caches
+/.mvn/
+/.mvn/
+
+# User-specific files
+*.swp
+*.swo
+
+# Generated jars
+*.jar
+
+# CI/CD workflows (not required for build)
+.github/
+
+# Optional: ignore local config
+config/

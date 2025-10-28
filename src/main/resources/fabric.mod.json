@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "serversleepmod",
+	"version": "${version}",
+	"name": "Server Sleep Mod",
+	"description": "Implements the playersSleepingPercentage gamerule (useless after 1.17 but I didn't pay attention to change logs).",
+	"authors": [
+		"Loyal0713"
+	],
+	"contact": {
+		"homepage": "https://github.com/Loyal0713/ServerSleepMod",
+		"sources": "https://github.com/Loyal0713/ServerSleepMod"
+	},
+	"license": "MIT",
+	"icon": "assets/serversleepmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"loyal0713.serversleepmod.Serversleepmod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.19",
+		"java": ">=17",
+		"fabric": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
